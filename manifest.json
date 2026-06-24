@@ -1,0 +1,20 @@
+{
+  "name": "Geotechnik",
+  "short_name": "Geotechnik",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#831843",
+  "background_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "lang": "de",
+  "orientation": "natural",
+  "scope": "/",
+  "description": "Professionelle geotechnische Dienstleistungen in Hildesheim, Germany. Bodenstudien, Prüfungen und technische Beratung.",
+  "id": "/hildesheim-9827"
+}

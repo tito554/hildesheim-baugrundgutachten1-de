@@ -1,0 +1,51 @@
+# Geotechnik — Hildesheim
+
+> Geotechnical engineering services in Hildesheim, Deutschland.
+
+## Services
+- [Anker](https://hildesheim.baugrundgutachten1.de/anker/)
+- [Atterberg Grenzen](https://hildesheim.baugrundgutachten1.de/atterberg-grenzen/)
+- [Aushub](https://hildesheim.baugrundgutachten1.de/aushub/)
+- [Aushub Monitoring](https://hildesheim.baugrundgutachten1.de/aushub-monitoring/)
+- [Bodenplatten](https://hildesheim.baugrundgutachten1.de/bodenplatten/)
+- [Bodenverbesserung](https://hildesheim.baugrundgutachten1.de/bodenverbesserung/)
+- [Boschungsstabilitat](https://hildesheim.baugrundgutachten1.de/boschungsstabilitat/)
+- [Cbr Strasse](https://hildesheim.baugrundgutachten1.de/cbr-strasse/)
+- [Cpt Versuch](https://hildesheim.baugrundgutachten1.de/cpt-versuch/)
+- [Erdbebenisolierung](https://hildesheim.baugrundgutachten1.de/erdbebenisolierung/)
+- [Flexibler Belag](https://hildesheim.baugrundgutachten1.de/flexibler-belag/)
+- [Fundamente](https://hildesheim.baugrundgutachten1.de/fundamente/)
+- [Grundungen](https://hildesheim.baugrundgutachten1.de/grundungen/)
+- [Hange](https://hildesheim.baugrundgutachten1.de/hange/)
+- [In Situ Durchlassigkeit](https://hildesheim.baugrundgutachten1.de/in-situ-durchlassigkeit/)
+- [Injektionen](https://hildesheim.baugrundgutachten1.de/injektionen/)
+- [Korngrossenanalyse](https://hildesheim.baugrundgutachten1.de/korngrossenanalyse/)
+- [Labor](https://hildesheim.baugrundgutachten1.de/labor/)
+- [Labor In Situ](https://hildesheim.baugrundgutachten1.de/labor-in-situ/)
+- [Masw](https://hildesheim.baugrundgutachten1.de/masw/)
+- [Pfahle](https://hildesheim.baugrundgutachten1.de/pfahle/)
+- [Proctor Versuche](https://hildesheim.baugrundgutachten1.de/proctor-versuche/)
+- [Ruttelverdichtung](https://hildesheim.baugrundgutachten1.de/ruttelverdichtung/)
+- [Sandkegel Dichte](https://hildesheim.baugrundgutachten1.de/sandkegel-dichte/)
+- [Schottersaulen](https://hildesheim.baugrundgutachten1.de/schottersaulen/)
+- [Schurfgruben](https://hildesheim.baugrundgutachten1.de/schurfgruben/)
+- [Seismik](https://hildesheim.baugrundgutachten1.de/seismik/)
+- [Seismische Mikrozonierung](https://hildesheim.baugrundgutachten1.de/seismische-mikrozonierung/)
+- [Seismische Refraktion](https://hildesheim.baugrundgutachten1.de/seismische-refraktion/)
+- [Spt Bohrung](https://hildesheim.baugrundgutachten1.de/spt-bohrung/)
+- [Starrer Belag](https://hildesheim.baugrundgutachten1.de/starrer-belag/)
+- [Strassenbau](https://hildesheim.baugrundgutachten1.de/strassenbau/)
+- [Stutzmauern](https://hildesheim.baugrundgutachten1.de/stutzmauern/)
+- [Tiefe Aushube](https://hildesheim.baugrundgutachten1.de/tiefe-aushube/)
+- [Triaxialversuch](https://hildesheim.baugrundgutachten1.de/triaxialversuch/)
+- [Untersuchung](https://hildesheim.baugrundgutachten1.de/untersuchung/)
+- [Verflussigung](https://hildesheim.baugrundgutachten1.de/verflussigung/)
+- [Weichbodentunnel](https://hildesheim.baugrundgutachten1.de/weichbodentunnel/)
+- [Widerstand](https://hildesheim.baugrundgutachten1.de/widerstand/)
+
+## Contact
+- Website: https://hildesheim.baugrundgutachten1.de/
+
+## About
+This site provides geotechnical engineering services in Hildesheim, Deutschland.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
